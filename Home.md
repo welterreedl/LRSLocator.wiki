@@ -8,7 +8,7 @@ This widget is designed to help search and view [linear referencing services](ht
 
 - Identify measures for each route by map click
 - Search for a Route ID and measure (single or range)
-- Snap to Intersections with registered Intersection Layers
+- [Snap to Intersections](https://github.com/welterreedl/LRSLocator/wiki/Intersection-Snapping) with registered Intersection Layers
 - Identify routes with a map click
 - Search in bulk using a CSV (route or point geometry)
 - Export results to CSV, GeoJSON, or Shapefile (M and Z geometry)
