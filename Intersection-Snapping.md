@@ -15,3 +15,5 @@ The current status is provided on the bottom of the intersection snapping pane a
 * Ready (number of points): Shown when intersection snapping is ready along with how many points are currently on the map
 
 A visual indicator will appear on the map whenever the map cursor is within 17 pixels of a snapping point. This visual indicator can be preconfigured.
+
+When a map click is performed while a visual indicator is present, the resulting point is of the same location as the visual indicator or snapping point.
