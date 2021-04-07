@@ -11,5 +11,5 @@
 
 ### Optional Prerequisites
 
-* To enable Intersection Snapping, your map service needs to have at least one registered intersection layer
+* For Intersection Snapping to be available, your map service needs to have at least one registered intersection layer
 * To create an Attribute Set, your map service needs to have at least one registered event layer
