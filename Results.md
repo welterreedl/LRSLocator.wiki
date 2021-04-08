@@ -6,6 +6,8 @@ If you click a result once, the map will pan to that result. If you double-click
 
 If you click the 'X' in the top right corner of a result, that result will be removed from the map and the 'Results' tab.
 
+To clear all results, click the trash can icon in the top right corner of the 'Results' tab. A popup will appear to verify this action, but can be prevented from appearing on further occasions.
+
 
 ***
 To export results, click the cloud icon in the top right corner of the 'Results' tab.
