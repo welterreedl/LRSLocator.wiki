@@ -2,7 +2,7 @@ Results appear in the 'Results' tab when a search is complete. If no results are
 
 If a result is present in the 'Results' tab, it will be present on the map.
 
-If you click a result once, the map will pan to that result. If you double-click a result, you will pan and zoom into that result. If you click 'Highlight Result', the result will be highlighted on the map. This is more useful for searches that result in multiple segments.
+If you click a result once, the map will pan to that result. If you double-click a result, you will pan and zoom into that result. If you click 'Highlight Result', the result will be highlighted on the map with an arrow at the end for linear features. This is more useful for searches that result in multiple segments.
 
 If you click the 'X' in the top right corner of a result, that result will be removed from the map and the 'Results' tab.
 
