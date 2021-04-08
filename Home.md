@@ -13,7 +13,7 @@ This widget is designed to help search and view [linear referencing services](ht
 - Search in bulk using a CSV (route or point geometry)
 - Export results to CSV, GeoJSON, or Shapefile (M and Z geometry)
 - Highlight results with arrows to show direction that measures increase
-- Use existing points on the map by utilising the 'Use Point in LRS Locator' feature action in each popup
+- Use existing points on the map by utilising the 'Use Point in LRS Locator' [feature action](https://github.com/welterreedl/LRSLocator/wiki/Feature-Action) in each popup
 
 ### Contributors
 - Liam Welter-Reed: [WelterReedL@michigan.gov](mailto:welterreedl@michigan.gov)
