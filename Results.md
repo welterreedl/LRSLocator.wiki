@@ -16,4 +16,6 @@ A popup will appear to allow the user to configure export options. The user can 
 
 Results exported to CSV contain only data attributes, no spatial data. Results exported to GeoJSON contain data attributes and spatial data, M and Z geometry is not kept intact. Results exported to Shapefile contain data attributes, spatial data, as well as M and Z geometry. M and Z geometry is useful in desktop applications because of the ability to derive measures from existing features.
 
+Results are converted to Shapefile with a modified version of [shp-write](https://www.npmjs.com/package/shp-write-update).
+
 For example, if I have a route that is 200 miles long, I can search for that route with LRS Locator and export it to Shapefile. I have 300 point features that are mapped along this route. I can take both the exported Shapefile and my existing point features into a desktop GIS software and add M geometry to the existing point features based on where they are located in relation to the route that was exported. Those point features are the referenced to a network in the linear referencing system and can be used for planning, reporting, etc.
